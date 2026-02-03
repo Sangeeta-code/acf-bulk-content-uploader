@@ -167,7 +167,6 @@
             // Headers
             var headers = [
                 'product_id',
-                'product_sku',
                 'switch_to_new_layout',
                 'info_items',
                 'additional_info_text',
@@ -183,40 +182,38 @@
             
             csv += headers.join(',') + '\n';
             
-            // Sample row 1
+            // Sample row 1 - Product with data
             var sampleRow1 = [
                 '123',
-                'PRODUCT-SKU-001',
                 '1',
-                '"Item 1\\nItem 2\\nItem 3"',
-                'Additional information text here',
-                '"<h3>How to Use</h3><p>Step 1: Do this</p><p>Step 2: Do that</p>"',
-                '"<h3>Why Choose Us</h3><p>We offer the best quality products.</p>"',
-                '"<table><tr><th>Feature</th><th>Us</th><th>Them</th></tr></table>"',
-                'https://example.com/image.jpg',
-                '"[{\\"icon\\":\\"https://example.com/icon1.svg\\",\\"benefit\\":\\"Benefit 1\\"},{\\"icon\\":\\"https://example.com/icon2.svg\\",\\"benefit\\":\\"Benefit 2\\"}]"',
-                '"[{\\"label\\":\\"Quality\\",\\"our\\":\\"Premium\\",\\"other\\":\\"Standard\\"}]"',
-                '"[{\\"icon\\":\\"https://example.com/effect-icon.svg\\",\\"title\\":\\"Effect Title\\",\\"content\\":\\"<p>Effect description</p>\\"}]"',
-                '"[{\\"question\\":\\"What is this product?\\",\\"answer\\":\\"<p>This is a great product.</p>\\"}]"'
+                '"<span class=\\"tag sleep\\">Tobacco</span>\\n<span class=\\"tag cbd-thc\\">2.4%</span>\\n<span class=\\"tag high-potency\\">1.5ml</span>"',
+                'The tobacco taste comes through smooth right from the first draw.',
+                '"<ul>\\n\\t<li style=\\"font-weight: 400;\\" aria-level=\\"1\\"><span style=\\"font-weight: 400;\\">Remove the used pod from your device. </span></li>\\n\\t<li style=\\"font-weight: 400;\\" aria-level=\\"1\\"><span style=\\"font-weight: 400;\\">Insert a new pod until it clicks in place. </span></li>\\n\\t<li style=\\"font-weight: 400;\\" aria-level=\\"1\\"><span style=\\"font-weight: 400;\\">Inhale through the mouthpiece to activate. </span></li>\\n\\t<li style=\\"font-weight: 400;\\" aria-level=\\"1\\"><span style=\\"font-weight: 400;\\">Replace the pod once empty.</span></li>\\n</ul>"',
+                '"<a href=\\"https://electronicpuffs.com/\\"><b>Electronic Puffs</b></a><span style=\\"font-weight: 400;\\"> sells authentic pods and devices only. Orders ship fast and are packed with care.</span>"',
+                '',
+                '',
+                '',
+                '',
+                '',
+                '"[{\\"question\\":\\"What comes in a pack?\\",\\"answer\\":\\"<p>Each pack includes two prefilled pods.</p>\\"},{\\"question\\":\\"How to use?\\",\\"answer\\":\\"<p>Simply insert the pod and inhale to activate.</p>\\"}]"'
             ];
             
             csv += sampleRow1.join(',') + '\n';
             
-            // Sample row 2
+            // Sample row 2 - Product with minimal data
             var sampleRow2 = [
                 '124',
-                'PRODUCT-SKU-002',
-                '0',
-                '"Different items\\nMore info"',
-                'More additional text',
+                '1',
+                '"<span class=\\"tag sleep\\">Menthol</span>\\n<span class=\\"tag cbd-thc\\">3.6%</span>\\n<span class=\\"tag high-potency\\">Box of 5</span>"',
+                'Bold menthol flavor with cooling finish.',
+                '"<ul>\\n\\t<li>Step 1: Insert pod</li>\\n\\t<li>Step 2: Inhale to activate</li>\\n\\t<li>Step 3: Replace when empty</li>\\n</ul>"',
+                '"<a href=\\"https://electronicpuffs.com/\\"><b>Electronic Puffs</b></a> - Fast shipping and authentic products."',
                 '',
                 '',
                 '',
                 '',
-                '"[{\\"icon\\":\\"https://example.com/icon3.svg\\",\\"benefit\\":\\"Another benefit\\"}]"',
                 '',
-                '',
-                '"[{\\"question\\":\\"How to use?\\",\\"answer\\":\\"<p>Use it like this.</p>\\"}]"'
+                '"[{\\"question\\":\\"What is the nicotine strength?\\",\\"answer\\":\\"<p>This product contains 3.6% nicotine.</p>\\"}]"'
             ];
             
             csv += sampleRow2.join(',') + '\n';
